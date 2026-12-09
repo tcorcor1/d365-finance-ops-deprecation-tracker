@@ -6,6 +6,27 @@ Note
 
 For detailed information about objects in finance and operations apps, see the Technical reference reports (en-us/dynamics/s-e/global/axtechrefrep_6). You can compare the different versions of these reports to learn about objects that changed or were removed in each version of finance and operations apps.
 
+## Features removed or deprecated in December 2026### Finance insights: Customer payment predictions and AI-enhanced cash flow forecasting
+
+
+Reason for deprecation or removal
+Finance insights is built on legacy AI Builder prediction models. Microsoft is focusing investment on analytics and agent capabilities in Dynamics 365 Finance.
+
+Replaced by another feature?
+No. Cash flow forecasting and credit and collections management remain available. For more information, see Prepare for the removal of Finance insights.
+
+Product areas affected
+Application
+
+Deployment option
+Cloud
+
+Status
+Deprecated: Starting December 8, 2026, Finance insights isn't available for new installation. On June 8, 2027, Customer payment predictions and AI-enhanced cash flow forecasting will be removed, and trained models, prediction history, and Finance insights configuration will be deleted.
+
+
+
+
 ## Features removed or deprecated in the Finance 10.0.47 release### Audit file (NL) Electronic Reporting format for Netherlands
 
 
@@ -116,7 +137,7 @@ Deprecated: By November 1, 2026, the SIE export format (SE) ER format and SIE ex
 
 
 
-Reason for deprecation/removal
+Reason for deprecation or removal
 Replaced with Fiscal Journal in Electronic Reporting ER format. For more information, see Fiscal Journal for Italy
 
 Replaced by another feature?
@@ -155,7 +176,7 @@ Deprecated: By November 1, 2026, the EU Sales list (DE) ER format won't be suppo
 
 
 
-## Features removed or deprecated in the Finance 10.0.43 release### Sales tax report for Belgium, Purchase sales tax transactions, Sales tax transactions re sales, Additional sales tax report boxes (design based on reporting codes), and Belgium report layout.INTERVAT tax declaration (./localizations/belgium/emea-bel-intervat-tax-declaratio)
+## Features removed or deprecated in the Finance 10.0.43 release### Sales tax report for Belgium, Purchase sales tax transactions, Sales tax transactions re sales, Additional sales tax report boxes (design based on reporting codes), and Belgium report layoutINTERVAT tax declaration (./localizations/belgium/emea-bel-intervat-tax-declaratio)
 
 
 
@@ -397,7 +418,7 @@ Deployment option
 All
 
 Status
-Deprecated: Finance 10.0.38 release no longer supports Electronic Invoicing integration using Microsoft Dataverse.
+Deprecated: Finance 10.0.38 release no longer supports Electronic invoicing integration using Microsoft Dataverse.
 
 
 
@@ -447,7 +468,7 @@ Deprecated: Finance 10.0.38 release no longer supports the TaxYearlyCom_IT and T
 ## Features removed or deprecated in the Finance 10.0.36 release### "FTA VAT Audit File (AE)" Electronic reporting (ER) format that uses the "Standard Audit File model mapping" and "FAF declaration" menu item
 
 
-Reason for deprecation/removal
+Reason for deprecation or removal
 Replaced by a new FTA Tax Audit File - FAF in TXT (AE) Electronic reporting (ER) format that uses the SAF-T General model mapping and the Standard Audit File for Tax (SAF-T) electronic report feature. For more information, see FTA Tax Audit File (FAF) in TXT format for the United Arab Emirates.
 
 Replaced by another feature?
